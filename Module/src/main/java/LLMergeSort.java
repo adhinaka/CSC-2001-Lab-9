@@ -24,7 +24,7 @@ public class LLMergeSort {
     }
 
     static <T extends Comparable<T>> Node<T> merge(Node<T> left, Node<T> right) {
-        Node<T> toSort = new Node<>(null, -1);
+        Node<T> toSort = new Node<>(null, -1, null);
         Node<T> out = toSort;
 
         while (left != null && right != null) {
